@@ -16,3 +16,10 @@ Use `brew install bglezseoane/tap/<formula>` to install a formula.
 - `gitfind`: Find local git repositories. View [homepage](https://github.com/bglezseoane/gitfind).
 - `jour`: Utility for a high-level machine maintenance journal. View [homepage](https://github.com/bglezseoane/jour).
 - `monoshape`: Extracts monochromatic shapes. View [homepage](https://github.com/bglezseoane/monoshape).
+
+
+### Casks (`./Casks`)
+
+Use `brew install --cask bglezseoane/tap/<cask>` to install a cask.
+
+- `anverso`: Turn two photos of an ID card into a one-page A4 PDF. View [homepage](https://github.com/bglezseoane/anverso).
