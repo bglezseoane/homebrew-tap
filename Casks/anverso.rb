@@ -1,6 +1,6 @@
 cask "anverso" do
-  version "1.0.0"
-  sha256 "a7f1741cc2f8ec0d3bbf1f680d3fada39037feb163b20cc08b79ae47a70ffec0"
+  version "1.0.1"
+  sha256 "cd234d5ca2883676d859f7b779da13a208ac5586b1c175838f0cf7afaa4b4995"
 
   url "https://github.com/bglezseoane/anverso/releases/download/v#{version}/Anverso-#{version}.zip"
   name "Anverso"
