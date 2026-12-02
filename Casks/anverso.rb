@@ -7,7 +7,7 @@ cask "anverso" do
   desc "Turn two photos of an ID card into a one-page A4 PDF"
   homepage "https://github.com/bglezseoane/anverso"
 
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "Anverso.app"
 
