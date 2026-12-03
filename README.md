@@ -23,3 +23,4 @@ Use `brew install bglezseoane/tap/<formula>` to install a formula.
 Use `brew install --cask bglezseoane/tap/<cask>` to install a cask.
 
 - `anverso`: Turn two photos of an ID card into a one-page A4 PDF. View [homepage](https://github.com/bglezseoane/anverso).
+- `safari-router`: Opens each link in the Safari profile set by your rules. View [homepage](https://github.com/bglezseoane/safari-router).
