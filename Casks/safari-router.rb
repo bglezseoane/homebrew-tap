@@ -1,6 +1,6 @@
 cask "safari-router" do
-  version "0.1.1"
-  sha256 "2dfe09a8acdceceb6d003ea89bd026f55da8a185d29a49ddd245845845b36ff4"
+  version "0.1.2"
+  sha256 "7413e434c017e611c85aaac221fdd1792ed9a0010c052bb8bd489e5946809160"
 
   url "https://github.com/bglezseoane/safari-router/releases/download/v#{version}/SafariRouter-#{version}.zip"
   name "Safari Router"
