@@ -1,6 +1,6 @@
 cask "ramal" do
-  version "0.2.0"
-  sha256 "f8b6db88096e5b45e31b13eedb79682cd359a528b2ad912e73c5eeab8cec653a"
+  version "0.3.0"
+  sha256 "e32734b34db513ee7e4b4ef81b0c28ba9cb47350a43aa9309f6188e1f536310e"
 
   url "https://github.com/bglezseoane/ramal/releases/download/v#{version}/Ramal-#{version}.zip"
   name "Ramal"
