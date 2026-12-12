@@ -1,6 +1,6 @@
 cask "ramal" do
-  version "0.1.0"
-  sha256 "4770f5bec7dcc8bfa3b3b8b9639d9169db2481f32cc4dc7de83d24c9f17280c3"
+  version "0.2.0"
+  sha256 "f8b6db88096e5b45e31b13eedb79682cd359a528b2ad912e73c5eeab8cec653a"
 
   url "https://github.com/bglezseoane/ramal/releases/download/v#{version}/Ramal-#{version}.zip"
   name "Ramal"
@@ -10,6 +10,7 @@ cask "ramal" do
   depends_on macos: :sonoma
 
   app "Ramal.app"
+  binary "#{appdir}/Ramal.app/Contents/Resources/ramal"
 
   zap trash: [
     "~/Library/Preferences/es.glezseoane.ramal.plist",
