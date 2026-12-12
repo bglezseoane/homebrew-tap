@@ -29,4 +29,5 @@ These projects are archived and no longer maintained. Their formulae remain for 
 Use `brew install --cask bglezseoane/tap/<cask>` to install a cask.
 
 - `anverso`: Turn two photos of an ID card into a one-page A4 PDF. View [homepage](https://github.com/bglezseoane/anverso).
+- `ramal`: Git client built around branches, across a catalog of repositories. View [homepage](https://github.com/bglezseoane/ramal).
 - `safari-router`: Opens each link in the Safari profile set by your rules. View [homepage](https://github.com/bglezseoane/safari-router).
