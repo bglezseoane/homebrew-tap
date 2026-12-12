@@ -7,6 +7,8 @@ class FinderTagsButler < Formula
   version "0.1.dev2"
   sha256 "93b2d396d9c13a67e8d7e9a492bb9f4e2d11e443ed061da83bb25aa05e1474b2"
 
+  deprecate! date: "2026-12-12", because: :repo_archived
+
   depends_on "python@3.8"
   depends_on "tag"
 

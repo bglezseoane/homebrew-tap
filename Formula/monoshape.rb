@@ -6,6 +6,8 @@ class Monoshape < Formula
   url "https://github.com/bglezseoane/monoshape/archive/v1.2.tar.gz"
   sha256 "0780833c7cae70577906babed094bc0cd1a829f3806c3122b22c5188e0c60e21"
 
+  deprecate! date: "2026-12-12", because: :repo_archived
+
   depends_on "jpeg" => :build
   depends_on "librsvg"
   depends_on "python"
